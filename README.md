@@ -1,46 +1,14 @@
-### Hi there 🌱  
+Full stack engineer in San Francisco.
 
-## 🖥️ My Portfolio  
-Check out my portfolio website to see my projects and experience:  
-➡️ [**My Portfolio**](https://dieg0raf.github.io/)  
+I build features end to end, mostly frontend and backend, plus some infrastructure. I also work directly with customers and fix their issues in the code myself.
 
-## Currently Learning: Systems Programming  
+React · Next.js · Flask · Postgres · AWS · Docker
 
-I'm deeply interested in understanding how computers work at a low level — from how code runs on hardware, to how systems coordinate resources, handle memory, I/O, networking, and more. I'm pursuing systems programming through both operating systems and C programming fundamentals.
+<!-- hours -->
+<!-- /hours -->
 
-### Operating Systems  
-Studying *Operating Systems: Three Easy Pieces* and exploring the [xv6](https://github.com/Dieg0raf/xv6) teaching OS.  
-➡️ [My xv6 Changes & Experiments](https://github.com/Dieg0raf/xv6)  
-➡️ [OSTEP Textbook](https://pages.cs.wisc.edu/~remzi/OSTEP/)
+## Currently building
 
-### Completed Books  
-Here are some books I’ve completed, along with practice repositories for each:  
-- *The C Programming Language* (K&R) — [Practice Repo](https://github.com/Dieg0raf/k-and-r-practice)  
-- *Operating Systems: Three Easy Pieces* — [Practice Repo](https://github.com/Dieg0raf/os)
+**[RetailReady](https://www.retailreadyai.com/)** (YC W24): I joined as engineer #4. We help brands and third-party logistics companies ship to retailers without getting fined.
 
-## 📊 Coding during the Past 7 Days: 
-<!--START_SECTION:waka-->
-
-```txt
-Python       34 hrs 50 mins  ███████████████▒░░░░░░░░░   61.39 %
-TypeScript   21 hrs 12 mins  █████████▒░░░░░░░░░░░░░░░   37.37 %
-Markdown     31 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.94 %
-Bash         8 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 %
-HTML         2 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 %
-```
-
-<!--END_SECTION:waka-->
-<!--
-**Dieg0raf/Dieg0raf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://dieg0raf.github.io/) · [LinkedIn](https://www.linkedin.com/in/diego-rafael-8668b02b1/) · [Email](mailto:rafael2002diego@gmail.com)

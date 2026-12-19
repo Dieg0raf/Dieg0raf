@@ -1,0 +1,26 @@
+name: Coding hours
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 13 * * *" # once a day, 5:30 or 6:30 AM in San Francisco
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/hours.py
+        env:
+          WAKATIME_TOKEN: ${{ secrets.WAKATIME_TOKEN }}
+      - name: Save the README and drawing if they changed
+        run: |
+          git add README.md assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update coding hours"
+          git push
