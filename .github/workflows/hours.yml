@@ -16,9 +16,9 @@ jobs:
       - run: python3 scripts/hours.py
         env:
           WAKATIME_TOKEN: ${{ secrets.WAKATIME_TOKEN }}
-      - name: Save the README and drawing if they changed
+      - name: Save the README if it changed
         run: |
-          git add README.md assets
+          git add README.md
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
