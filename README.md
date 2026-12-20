@@ -10,7 +10,7 @@ React · Next.js · Flask · Postgres · AWS · Docker
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hours-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/hours-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hours-desktop-dark.svg">
-  <img width="100%" alt="57h 48m coded this week: Python 36h 8m, Markdown 5h 50m, TypeScript 4h 26m, HTML 2h 29m, Text 1h 53m" src="assets/hours-desktop-light.svg">
+  <img width="100%" alt="54h 55m coded this week: Python 34h 19m, Markdown 5h 48m, TypeScript 3h 57m, Text 1h 49m, HTML 1h 6m" src="assets/hours-desktop-light.svg">
 </picture>
 
 <!-- /hours -->
