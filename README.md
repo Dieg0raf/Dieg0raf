@@ -11,13 +11,13 @@ Full stack engineer in San Francisco. I own features from idea to production, an
 ### This week
 
 ```text
-52h 38m coded
+47h 48m coded
 
-Python        30h 33m   ███████████████░░░░░░░░░░   58%
-Markdown       4h 49m   ██░░░░░░░░░░░░░░░░░░░░░░░    9%
-TypeScript     3h 27m   ██░░░░░░░░░░░░░░░░░░░░░░░    7%
-Bash           3h 21m   ██░░░░░░░░░░░░░░░░░░░░░░░    6%
-Text           1h 44m   █░░░░░░░░░░░░░░░░░░░░░░░░    3%
+Python        24h 53m   █████████████░░░░░░░░░░░░   52%
+Markdown       4h 52m   ███░░░░░░░░░░░░░░░░░░░░░░   10%
+Bash           3h 21m   ██░░░░░░░░░░░░░░░░░░░░░░░    7%
+TypeScript      3h 9m   ██░░░░░░░░░░░░░░░░░░░░░░░    7%
+Text           2h 17m   █░░░░░░░░░░░░░░░░░░░░░░░░    5%
 ```
 
 <!-- /hours -->
